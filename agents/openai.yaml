@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cassette"
+  short_description: "Manage Cassette infrastructure with the cassette CLI"
+  default_prompt: "Use this skill to authenticate to Cassette and inspect or operate instances, containers, metrics, logs, backups, schedules, and SSH keys with the cassette CLI."
